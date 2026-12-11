@@ -32,40 +32,40 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-10 by Dirección Nacional de Ingresos Tributarios (DNIT) — 30 rates. Updated 2026-12-10.</summary>
+<summary>Table as text: published 2026-12-11 by Dirección Nacional de Ingresos Tributarios (DNIT) — 30 rates. Updated 2026-12-11.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | PYG | reference | 1704.1 |
+| AED | PYG | reference | 1707.18 |
 | ARS | PYG | reference | 3.85 |
-| AUD | PYG | reference | 4130.94 |
-| BOB | PYG | reference | 518.12 |
-| BRL | PYG | reference | 1102.65 |
-| CAD | PYG | reference | 4383.36 |
-| CHF | PYG | reference | 7323.03 |
-| CLP | PYG | reference | 6.12 |
-| CNY | PYG | reference | 937.88 |
-| COP | PYG | reference | 1.79 |
-| DKK | PYG | reference | 910.94 |
-| EUR | PYG | reference | 6808.54 |
-| GBP | PYG | reference | 8165.49 |
-| HKD | PYG | reference | 799.59 |
-| HUF | PYG | reference | 18.52 |
-| INR | PYG | reference | 67.64 |
-| JPY | PYG | reference | 38.82 |
-| KRW | PYG | reference | 4.74 |
-| MXN | PYG | reference | 316.31 |
-| NOK | PYG | reference | 636.74 |
-| NZD | PYG | reference | 3401.76 |
-| PEN | PYG | reference | 1806.08 |
-| SEK | PYG | reference | 605.99 |
-| SGD | PYG | reference | 4842.55 |
-| THB | PYG | reference | 184.44 |
-| TRY | PYG | reference | 122.55 |
-| TWD | PYG | reference | 189.58 |
-| USD | PYG | reference | 6259 |
-| UYU | PYG | reference | 151.54 |
-| ZAR | PYG | reference | 359.95 |
+| AUD | PYG | reference | 4098.9 |
+| BOB | PYG | reference | 520.35 |
+| BRL | PYG | reference | 1090.77 |
+| CAD | PYG | reference | 4361.65 |
+| CHF | PYG | reference | 7262.35 |
+| CLP | PYG | reference | 6.08 |
+| CNY | PYG | reference | 938.78 |
+| COP | PYG | reference | 1.78 |
+| DKK | PYG | reference | 905.16 |
+| EUR | PYG | reference | 6765.04 |
+| GBP | PYG | reference | 8120.69 |
+| HKD | PYG | reference | 800.5 |
+| HUF | PYG | reference | 18.39 |
+| INR | PYG | reference | 67.59 |
+| JPY | PYG | reference | 38.78 |
+| KRW | PYG | reference | 4.72 |
+| MXN | PYG | reference | 316.7 |
+| NOK | PYG | reference | 633.76 |
+| NZD | PYG | reference | 3368.41 |
+| PEN | PYG | reference | 1802.33 |
+| SEK | PYG | reference | 599.97 |
+| SGD | PYG | reference | 4835.59 |
+| THB | PYG | reference | 184.77 |
+| TRY | PYG | reference | 122.71 |
+| TWD | PYG | reference | 189.96 |
+| USD | PYG | reference | 6270.32 |
+| UYU | PYG | reference | 151.82 |
+| ZAR | PYG | reference | 357.72 |
 
 </details>
 
